@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypeinvite",
-    "version": "5.0.0",
     "type": "elgg-plugin",
     "description": "Invite-based user registration for Elgg \u2014 email invitations, invite-only networks, and group invitations.",
     "homepage": "https://github.com/hypeJunction/Elgg3-hypeInvite",
